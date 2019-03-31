@@ -52,5 +52,12 @@ Helper functions:
 <br> </li>
 </ul>
 
+### Match module
+_match.py_
+
+This module matches string to infix regular expression.<br>
+Main function match(infix, string) takes infix regular expression and string to match it against. Infix expression is converted to postfix using _shunting_ module and final NFA representing regular expression is create using _thomspons_ module.<br>
+We have two sets representing current set of states and next set of states.<br>
+A helper function followes(state) returns set of states which are reachable from state following e(empty/any input) arrows.
 
 
