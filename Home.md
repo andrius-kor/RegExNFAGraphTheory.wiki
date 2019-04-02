@@ -60,4 +60,35 @@ Main function match(infix, string) takes infix regular expression and string to 
 We have two sets representing current set of states and next set of states.<br>
 A helper function followes(state) returns set of states which are reachable from state following e(empty/any input) arrows.
 
+### Regex module
+_regex.py_
+
+Main entry to the program module. This module responsible for command line interface implementation of program. Parsing arguments of command line, opening regular expressions file and strings file, both of the files are loaded to memory and files closed. Then match function from match module is called and results are printed to screen.
+
+## Usage
+
+Run program:
+
+_python regex.py "regex filename" "strings filename"_
+_regex filename_ - file containing regular expressions, each line represents individual expression.
+_strings filename_ - file containing strings to match against, each line represents individual line.
+
+Operators:
+
+Concatenation is not needed as it is inserted implicitly by the program.
+^ - start of string anchor operator:
+enter desired operands and operators, attach anchor operator at the end of expression. This will match strings which satisfy regular expression at the start of a string.
+
+All other operators (*, ?, +, |) usage is as usual. Repetition operators used together on one operand might provide undefined results.
+
+***
+
+### Insights
+
+_Start of string anchor operator implementation_ <br>
+ Implementation of this operator causing recursion error(stack overflow) when regular expression using it matching is successful. This is because fragments accept state is pointing to itself, giving the any number any character input is accepted after matching start of string. I have sorted the exception by putting try/except statement in match module which returns True by default if recursion errors is thrown. 
+
+
+
+
 
