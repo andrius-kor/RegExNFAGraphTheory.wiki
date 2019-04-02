@@ -49,7 +49,7 @@ Helper functions:
 <img src="https://swtch.com/~rsc/regexp/fig9.png"/></li>
 <li>start_anchor() - regex ^ operator implementation.New initial states edge1 to operands nfa initial state.
   Operands nfa accept edge1 to accept, accept edge2 to itself. Read more at insight section.
-<br> </li>
+<br><img src="http://oi65.tinypic.com/2i0r79s.jpg"/> </li>
 </ul>
 
 ### Match module
